@@ -160,10 +160,11 @@ A personal LeetCode review and note-taking tool designed to make coding practice
 
 ### 💻 Coding
 
-<img src="https://skillicons.dev/icons?i=python" height="48" />
+<img src="https://skillicons.dev/icons?i=python,go,ts" height="48" />
 
 <br>
-<b>Python</b>
+
+<b>Python</b> · Go <sub>(Learning)</sub> · TypeScript <sub>(Learning)</sub>
 
 <br>
 
