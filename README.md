@@ -127,22 +127,22 @@ I'm **Yuyang Xia (Tosid)**, a Master's student in Computer Science at **China Un
 <table>
   <tr>
     <td align="center" width="150">
+      <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg" width="42" height="42" alt="Claude" />
+      <br /><b>Claude</b><br /><sub>Daily Driver ❤️</sub>
+    </td>
+    <td align="center" width="150">
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg" width="42" height="42" alt="ChatGPT" />
-      <br /><b>ChatGPT</b><br /><sub>Daily Driver ❤️</sub>
+      <br /><b>ChatGPT</b><br /><sub>AI Assistant</sub>
     </td>
     <td align="center" width="150">
       <img src="https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg" width="42" height="42" alt="DeepSeek" />
       <br /><b>DeepSeek</b><br /><sub>AI Assistant</sub>
     </td>
-    <td align="center" width="150">
-      <img src="assets/doubao.png" width="42" height="42" alt="Doubao" />
-      <br /><b>Doubao</b><br /><sub>AI Assistant</sub>
-    </td>
   </tr>
 </table>
 
 <sub><i>AI-assisted development turns unfamiliar stacks into solvable problems — what matters most is building something people actually enjoy using.</i></sub><br />
-<sub><b>❤️ Team GPT</b> — definitely Team GPT, not Team Claude 🤪 <i>(sorry Claude, nothing personal)</i></sub>
+<sub><b>❤️ Team Claude</b> — former Team GPT, officially converted 😄</sub>
 
 </div>
 
